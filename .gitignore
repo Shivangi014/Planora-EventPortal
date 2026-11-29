@@ -1,0 +1,34 @@
+
+# .NET build files
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# User secrets and environment files
+.env
+.env.*
+!.env.example
+appsettings.*.json
+
+# Node dependencies
+client/node_modules/
+client/dist/
+client/.vite/
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local database and temporary files
+*.db
+*.sqlite
+*.tmp

@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Planora.API/Planora.API.csproj" />
+    <Project Path="src/Planora.Application/Planora.Application.csproj" />
+    <Project Path="src/Planora.Domain/Planora.Domain.csproj" />
+    <Project Path="src/Planora.Infrastructure/Planora.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Planora.Tests/Planora.Tests.csproj" />
+  </Folder>
+</Solution>
