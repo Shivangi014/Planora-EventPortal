@@ -5,30 +5,37 @@
 .vs/
 *.user
 *.suo
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+TestResults/
 
 # User secrets and environment files
 .env
 .env.*
 !.env.example
 appsettings.*.json
+*.pfx
+*.publishsettings
+*.pubxml
 
-# Node dependencies
+# Node dependencies and build files
+node_modules/
 client/node_modules/
 client/dist/
 client/.vite/
 
-# Logs
+# Logs and temporary files
 *.log
+*.tmp
+*.db
+*.sqlite
 
 # IDE files
 .idea/
 .vscode/
+.history/
 
 # Operating system files
 .DS_Store
 Thumbs.db
-
-# Local database and temporary files
-*.db
-*.sqlite
-*.tmp
