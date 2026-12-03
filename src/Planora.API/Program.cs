@@ -94,7 +94,7 @@ builder.Services.AddCors(options =>
     });
 });
 var app = builder.Build();
-/*using (var scope = app.Services.CreateScope())
+using (var scope = app.Services.CreateScope())
 {
     var roleManager = scope.ServiceProvider
         .GetRequiredService<RoleManager<IdentityRole>>();
@@ -113,7 +113,7 @@ var app = builder.Build();
             await roleManager.CreateAsync(new IdentityRole(role));
         }
     }
-}*/
+}
 // Role seeding temporarily disabled.
 // Restore after configuring a reachable MySQL database.
 // Configure the HTTP request pipeline.
