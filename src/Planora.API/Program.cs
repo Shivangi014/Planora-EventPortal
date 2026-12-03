@@ -90,7 +90,9 @@ builder.Services.AddCors(options =>
         policy.WithOrigins(
         "http://localhost:5173",
         "https://blue-river-01472da00.4.azurestaticapps.net"
-         );
+         )
+        .AllowAnyHeader()
+        .AllowAnyMethod();
     });
 });
 var app = builder.Build();
