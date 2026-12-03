@@ -109,3 +109,54 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+.page-navigation {
+  position: fixed !important;
+  top: 16px !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 48px;
+  z-index: 99999;
+  pointer-events: none;
+}
+
+.page-navigation button:first-child {
+  position: absolute;
+  left: 20px;
+  top: 0;
+}
+
+.page-navigation button:last-child {
+  position: absolute;
+  right: 20px;
+  top: 0;
+}
+
+.page-navigation button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border: 1px solid #5145e5;
+  border-radius: 25px;
+  background: #ffffff;
+  color: #5145e5;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  pointer-events: auto;
+  box-shadow: 0 3px 12px rgba(81, 69, 229, 0.15);
+}
+
+.page-navigation button:hover {
+  background: #5145e5;
+  color: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .page-navigation button {
+    padding: 9px 13px;
+    font-size: 12px;
+  }
+}
