@@ -1,7 +1,10 @@
 
-import { Navigate } from "react-router-dom";
+import { Navigate, useNavigate } from "react-router-dom";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 
 function ProtectedRoute({ children, allowedRoles }) {
+  const navigate = useNavigate();
+
   const token = localStorage.getItem("token");
   const user = JSON.parse(localStorage.getItem("user") || "{}");
 
@@ -15,7 +18,39 @@ function ProtectedRoute({ children, allowedRoles }) {
     return <Navigate to="/login" replace />;
   }
 
-  return children;
+  return (
+    <>
+      
+<div className="page-navigation">
+  <button
+    type="button"
+    onClick={() => {
+      if (window.history.length > 1) {
+        navigate(-1);
+      } else {
+        navigate("/", { replace: true });
+      }
+    }}
+    title="Go Back"
+  >
+    <ArrowLeft size={20} />
+    Back
+  </button>
+
+  <button
+    type="button"
+    onClick={() => navigate(1)}
+    title="Go Forward"
+  >
+    Forward
+    <ArrowRight size={20} />
+  </button>
+</div>
+
+
+      {children}
+    </>
+  );
 }
 
 export default ProtectedRoute;
