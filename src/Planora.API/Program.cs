@@ -127,5 +127,13 @@ app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();
-
+app.MapGet("/", () =>
+{
+    return Results.Ok(new
+    {
+        application = "Planora API",
+        status = "Running",
+        message = "Planora API is successfully deployed on Azure."
+    });
+});
 app.Run();
