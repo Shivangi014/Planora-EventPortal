@@ -1,0 +1,66 @@
+
+.organiser-layout .admin-main {
+  min-height: 100vh;
+}
+
+.organiser-actions {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.organiser-actions .management-card {
+  min-height: 105px;
+}
+
+.organiser-coming-soon {
+  cursor: default;
+  opacity: 0.85;
+}
+
+.organiser-coming-soon:hover {
+  transform: none;
+  box-shadow: none;
+  border-color: #eeeaf5;
+}
+
+.management-icon.green {
+  background: #e2f8eb;
+  color: #2ba66a;
+}
+
+.organiser-info-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #ffffff;
+  border: 1px solid #eeeaf5;
+  border-radius: 15px;
+  padding: 22px;
+}
+
+.organiser-info-card > div:nth-child(2) {
+  flex: 1;
+}
+
+.organiser-info-card h3 {
+  color: #45364f;
+  font-size: 15px;
+  margin: 0 0 8px;
+}
+
+.organiser-info-card p {
+  color: #91899d;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .organiser-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .organiser-info-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
